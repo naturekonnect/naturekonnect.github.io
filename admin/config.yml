@@ -22,7 +22,6 @@ collections:
             fields:
               - { label: Photo, name: image, widget: image }
               - { label: Title, name: title, widget: string }
-              - { label: Category, name: category, widget: select, options: [Flowers, Butterflies, Plants], required: false }
               - { label: Caption, name: caption, widget: text, required: false }
               - { label: Description for screen readers, name: alt, widget: string, required: false, hint: "A short sentence describing what is in the photo." }
               - { label: Date, name: date, widget: datetime, time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD" }
@@ -55,7 +54,6 @@ collections:
             fields:
               - { label: Title, name: title, widget: string }
               - { label: Date, name: date, widget: datetime, time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD" }
-              - { label: Tag, name: tag, widget: string, required: false, hint: "One word, such as Plants" }
               - { label: Cover photo, name: cover, widget: image, required: false }
               - { label: Short summary, name: summary, widget: string, required: false }
               - { label: Story, name: body, widget: markdown, buttons: [bold, italic, link, heading-two, quote, bulleted-list], editor_components: [] }
@@ -68,6 +66,5 @@ collections:
           - { label: Name, name: name, widget: string }
           - { label: Tagline, name: tagline, widget: string }
           - { label: Portrait photo, name: portrait, widget: image, required: false }
-          - { label: Home page wide photo, name: hero, widget: image, required: false, hint: "Leave empty to use your newest photo" }
           - { label: Instagram link, name: instagram_url, widget: string }
           - { label: About me, name: bio, widget: markdown, buttons: [bold, italic, link], editor_components: [] }
