@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: hanningtone60-stack/hanningtone60-stack.github.io   # change this (see README.md)
+  repo: hanningtone60-stack/naturekonnect   # change this (see README.md)
   branch: main
 
 media_folder: images/uploads
