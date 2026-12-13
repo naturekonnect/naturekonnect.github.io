@@ -1,0 +1,18 @@
+{
+  "photos": [
+    {
+      "title": "Deep blue",
+      "caption": "Looking straight up as the clouds rolled in.",
+      "alt": "Bright white clouds against a deep blue sky seen from below",
+      "image": "images/uploads/sky-deep-blue.jpg",
+      "date": "2026-11-05"
+    },
+    {
+      "title": "Between the buildings",
+      "caption": "A narrow strip of sky, with birds crossing it.",
+      "alt": "Clouds in a blue sky between two buildings, with small birds in flight",
+      "image": "images/uploads/sky-between-buildings.jpg",
+      "date": "2026-11-04"
+    }
+  ]
+}

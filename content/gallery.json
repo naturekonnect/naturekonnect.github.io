@@ -1,0 +1,84 @@
+{
+  "photos": [
+    {
+      "title": "Mallow bloom",
+      "caption": "Looking up into a pale pink flower with the sky behind it.",
+      "alt": "A pale pink five-petal flower with a deep magenta centre under large green leaves",
+      "image": "images/uploads/mallow-bloom.jpg",
+      "date": "2026-12-11",
+      "category": "Flowers"
+    },
+    {
+      "title": "Butterfly on purple",
+      "caption": "A brown and orange butterfly pausing on a purple flower spike.",
+      "alt": "A brown, black and orange butterfly feeding on a purple salvia flower",
+      "image": "images/uploads/butterfly-on-purple.jpg",
+      "date": "2026-12-11",
+      "category": "Butterflies"
+    },
+    {
+      "title": "White wings",
+      "caption": "A small flash of orange among the purple blooms.",
+      "alt": "A white butterfly with an orange patch on a bank of purple flowers",
+      "image": "images/uploads/white-wings.jpg",
+      "date": "2026-12-11",
+      "category": "Butterflies"
+    },
+    {
+      "title": "Bloodleaf",
+      "caption": "Iresine herbstii. Pink veins that look painted on.",
+      "alt": "Bright pink and maroon veined leaves with rosemary behind them",
+      "image": "images/uploads/bloodleaf.jpg",
+      "date": "2026-12-11",
+      "category": "Plants"
+    },
+    {
+      "title": "Firebush",
+      "caption": "Hamelia patens. Orange tubes of colour against a blue sky.",
+      "alt": "A shrub with clusters of orange-red tubular flowers under a blue sky",
+      "image": "images/uploads/firebush.jpg",
+      "date": "2026-12-11",
+      "category": "Flowers"
+    },
+    {
+      "title": "Little white buttons",
+      "caption": "Tiny white flower heads among purple and green leaves.",
+      "alt": "Small round white flower heads above purple-tinged leaves and clover-like leaves",
+      "image": "images/uploads/little-white-buttons.jpg",
+      "date": "2026-12-11",
+      "category": "Flowers"
+    },
+    {
+      "title": "Yellow walking iris",
+      "caption": "Neomarica longifolia. Each flower lasts only a day, so catching one open felt special.",
+      "alt": "A yellow flower with brown-spotted petals surrounded by long green leaves",
+      "image": "images/uploads/yellow-walking-iris.jpg",
+      "date": "2026-11-04",
+      "category": "Flowers"
+    },
+    {
+      "title": "Golden dewdrop",
+      "caption": "Duranta erecta. Soft purple flowers against bright lime leaves.",
+      "alt": "Small purple flowers hanging among bright yellow-green leaves",
+      "image": "images/uploads/golden-dewdrop.jpg",
+      "date": "2026-11-03",
+      "category": "Flowers"
+    },
+    {
+      "title": "Loquat blossoms",
+      "caption": "Eriobotrya japonica. Fuzzy buds and tiny white flowers on a loquat tree.",
+      "alt": "Clusters of fuzzy brown buds and small white flowers on a loquat branch",
+      "image": "images/uploads/loquat-blossoms-1.jpg",
+      "date": "2026-11-02",
+      "category": "Flowers"
+    },
+    {
+      "title": "Loquat blossoms, another view",
+      "caption": "The same loquat branch, a moment later.",
+      "alt": "A loquat branch with white flowers and woolly green leaves",
+      "image": "images/uploads/loquat-blossoms-2.jpg",
+      "date": "2026-11-01",
+      "category": "Flowers"
+    }
+  ]
+}
